@@ -1,0 +1,42 @@
+{
+    "1412533070887915622": {
+        "statusRotator": {
+            "delay": 5,
+            "statusList": [
+                "N1trad4 2.99 bio",
+                "Str3am1ngs 0.50 bio",
+                "M3mbr0s 1.50 bio",
+                "Trial 3.50"
+            ],
+            "emojisList": 2,
+            "currentIndex": 1
+        }
+    },
+    "1329288137590964254": {
+        "statusRotator": {
+            "delay": null,
+            "statusList": [
+                "Saturn Designer",
+                "A Melhor!",
+                "Entre agora na BIO!"
+            ],
+            "emojisList": 0,
+            "currentIndex": 1,
+            "startedAt": 1765343215993
+        }
+    },
+    "1397278418764173473": {
+        "statusRotator": {
+            "statusList": [
+                "Qualidade e Garantia? FocusGG",
+                "Suporte Garantido? FocusGG",
+                "Entrega Automática? FocusGG",
+                "FocusGG The Best"
+            ],
+            "emojiList": [],
+            "interval": 30,
+            "currentIndex": 3,
+            "startedAt": 1765322299862
+        }
+    }
+}
